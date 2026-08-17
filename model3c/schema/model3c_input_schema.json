@@ -1,0 +1,137 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+
+  "title": "Model3-C Input Schema",
+
+  "description":
+  "Input schema for Model 3-C Physical/Kinetic Layer",
+
+  "type": "object",
+
+
+  "required": [
+    "model",
+    "units"
+  ],
+
+
+  "properties": {
+
+
+    "model": {
+
+      "type": "string",
+
+      "const": "Model3-C"
+
+    },
+
+
+    "units": {
+
+
+      "type": "array",
+
+
+      "items": {
+
+
+        "type": "object",
+
+
+        "required": [
+
+          "unit_id",
+
+          "CO",
+
+          "S_structure",
+
+          "delta_t_baseline",
+
+          "delta_t_slow",
+
+          "delta_t_fast"
+
+        ],
+
+
+        "properties": {
+
+
+          "unit_id": {
+
+            "type":"integer",
+
+            "minimum":1
+
+          },
+
+
+          "CO": {
+
+            "type":"number",
+
+            "minimum":0
+
+          },
+
+
+          "S_structure": {
+
+            "type":"number",
+
+            "minimum":0,
+
+            "maximum":1
+
+          },
+
+
+          "S_evolution": {
+
+            "type":"number",
+
+            "minimum":0,
+
+            "maximum":1
+
+          },
+
+
+          "delta_t_baseline": {
+
+            "type":"number",
+
+            "exclusiveMinimum":0
+
+          },
+
+
+          "delta_t_slow": {
+
+            "type":"number",
+
+            "exclusiveMinimum":0
+
+          },
+
+
+          "delta_t_fast": {
+
+            "type":"number",
+
+            "exclusiveMinimum":0
+
+          }
+
+
+        }
+
+      }
+
+    }
+
+  }
+
+}

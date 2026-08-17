@@ -1,0 +1,49 @@
+{
+    "schema_name": "model15_to_model3c_structure_units",
+    "schema_version": "1.0",
+
+    "model": "Model1.5",
+
+    "candidate": "GCSF",
+
+    "units":[
+
+        {
+            "unit_id":1,
+
+            "residue_start":55,
+
+            "residue_end":97,
+
+            "CO":0.2786,
+
+            "S_structure":0.6253,
+
+            "S_evolution":null,
+
+            "evidence_level":"medium",
+
+            "source":"TSSS_peak+3D_contact_subgraph"
+        },
+
+
+        {
+            "unit_id":2,
+
+            "residue_start":98,
+
+            "residue_end":118,
+
+            "CO":0.35,
+
+            "S_structure":0.5,
+
+            "S_evolution":null,
+
+            "evidence_level":"medium",
+
+            "source":"TSSS_peak+3D_contact_subgraph"
+        }
+
+    ]
+}

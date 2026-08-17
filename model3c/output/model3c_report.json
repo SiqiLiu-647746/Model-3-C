@@ -1,0 +1,27 @@
+{
+    "model": "Model3-C",
+    "version": "V1_uncalibrated",
+    "description": "Physical/Kinetic Layer for translation rhythm evaluation",
+    "units": [
+        {
+            "unit_id": 1,
+            "CO": 0.275,
+            "kf": 0.08715343499971578,
+            "Q_baseline": 0.0566847727762696,
+            "Q_slow": 0.07034661228888917,
+            "Q_fast": 0.04746552250774394,
+            "B": 0.013661839512619567,
+            "S": -0.009219250268525658,
+            "R": 0.06476398935469652,
+            "decision": "keep"
+        }
+    ],
+    "global_score": {
+        "C_global": 0.05668478277626961
+    },
+    "validation": {
+        "C_range": 0.262883,
+        "ranking_stability": 1.0,
+        "confidence": "high"
+    }
+}
